@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InheritanceMinigame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b3fda1027a8659f4dbcbab8d9fd5a6ce263f94b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b6e47d02df6a27f61259117be560341e9a3c5d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("InheritanceMinigame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InheritanceMinigame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
