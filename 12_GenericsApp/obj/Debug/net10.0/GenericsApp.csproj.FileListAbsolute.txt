@@ -1,0 +1,15 @@
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\bin\Debug\net10.0\GenericsApp.exe
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\bin\Debug\net10.0\GenericsApp.deps.json
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\bin\Debug\net10.0\GenericsApp.runtimeconfig.json
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\bin\Debug\net10.0\GenericsApp.dll
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\bin\Debug\net10.0\GenericsApp.pdb
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.AssemblyInfoInputs.cache
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.AssemblyInfo.cs
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.sourcelink.json
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.dll
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\refint\GenericsApp.dll
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.pdb
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\GenericsApp.genruntimeconfig.cache
+C:\Users\User\Documents\GitHub\OOP\Generics\GenericsApp\obj\Debug\net10.0\ref\GenericsApp.dll

@@ -1,0 +1,15 @@
+C:\Users\User\Documents\GitHub\OOP\Explorer\bin\Debug\net10.0\Explorer.exe
+C:\Users\User\Documents\GitHub\OOP\Explorer\bin\Debug\net10.0\Explorer.deps.json
+C:\Users\User\Documents\GitHub\OOP\Explorer\bin\Debug\net10.0\Explorer.runtimeconfig.json
+C:\Users\User\Documents\GitHub\OOP\Explorer\bin\Debug\net10.0\Explorer.dll
+C:\Users\User\Documents\GitHub\OOP\Explorer\bin\Debug\net10.0\Explorer.pdb
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.AssemblyInfoInputs.cache
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.AssemblyInfo.cs
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.sourcelink.json
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.dll
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\refint\Explorer.dll
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.pdb
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\Explorer.genruntimeconfig.cache
+C:\Users\User\Documents\GitHub\OOP\Explorer\obj\Debug\net10.0\ref\Explorer.dll
