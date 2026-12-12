@@ -1,8 +1,20 @@
+using Frontend.Web.Services;
+using Microsoft.Extensions.Options;
+
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
+var backendUrl = builder.Configuration["BackendApi:BaseUrl"];
 
+Uri.TryCreate(backendUrl, UriKind.Absolute, out var backendUri);
+
+builder.Services.AddHttpClient<ProductApiClient>(client =>
+{
+    client.BaseAddress = backendUri;
+    client.Timeout = TimeSpan.FromSeconds(15);
+});
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
