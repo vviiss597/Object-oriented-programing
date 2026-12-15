@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "algorithm": "RSA-OAEP-SHA256",
+  "format": "SubjectPublicKeyInfo",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwvV4ao81ANpvqV12sYdiyzJuxEZJticf6rvK6FzTUCRVkWd6AqIdczNOqnwTSZTipG/vi04NAmd1o7yNADW7FmboiGukvEgXV9M3y//oSxcmeAa8VIxMhIJ9pEDMQkeCzXc2XFiV2VRydDWr58T4tncbw124ABicbJsAgikdDANso1Me/F2R3HO2JY8yEesgAmFuoVXV8dwBmJNUE/s88dSr/WRMdccqZYWQSlpbY4B\u002BlmsmZ\u002BhdMuZMvOMJOVzanm\u002BbQsWtjNvHu31DDkooiixOMjd7LnaeqIsKXT13AFDADQ1Jisdt0gTLWCv3CcOLytJ3M9WCJBZyS7Xvv8irUQIDAQAB"
+}
