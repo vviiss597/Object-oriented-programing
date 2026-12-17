@@ -1,0 +1,64 @@
+@page
+@model Frontend.Web.Pages.Songs.IndexModel
+@{
+    ViewData["Title"] = "My Playlist";
+}
+
+<h1>My Playlist</h1>
+<p><a asp-page="./Create" class="btn btn-primary">Add New Song</a></p>
+<form method="get" asp-page="./Index" class="mb-3">
+    <label asp-for="Query" class="form-label">Search by title or artist</label>
+    <div class="d-flex flex-wrap gap-2">
+        <input asp-for="Query" type="search" class="form-control w-auto"
+               placeholder="Song title or artist..." />
+        <button type="submit" class="btn btn-primary">Search</button>
+        <a asp-page="./Index" class="btn btn-outline-secondary">Clear</a>
+    </div>
+</form>
+
+
+@if (Model.ErrorMessage is not null)
+{
+    <div class="alert alert-danger" role="alert">@Model.ErrorMessage</div>
+}
+else if (Model.Items.Count == 0)
+{
+    <p>No songs found in your playlist.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Artist</th>
+                    <th scope="col">Album</th>
+                    <th scope="col">Genre</th>
+                    <th scope="col">Release Year</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var song in Model.Items)
+                {
+                    <tr>
+                        <td>@song.Title</td>
+                        <td>@song.Artist</td>
+                        <td>@song.Album</td>
+                        <td>@song.Genre</td>
+                        <td>@song.ReleaseYear</td>
+                        <td>
+                            <a asp-page="./Details" asp-route-id="@song.Id"
+                               aria-label="View details for @song.Title">Details</a>
+                            <a asp-page="./Edit" asp-route-id="@song.Id" class="ms-2"
+                                aria-label="Edit @song.Title">Edit</a>
+                            <a asp-page="./Delete" asp-route-id="@song.Id" class="ms-2 text-danger"
+                                aria-label="Delete @song.Title">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

@@ -1,0 +1,40 @@
+@page "{id:int}"
+@model Frontend.Web.Pages.Songs.DetailsModel
+@{
+    ViewData["Title"] = "Song Details";
+}
+
+<h1>Song Details</h1>
+
+@if (Model.ErrorMessage is not null)
+{
+    <div class="alert alert-danger" role="alert">@Model.ErrorMessage</div>
+    @* add a back button for Error page *@
+    <a asp-page="./Index" class="btn btn-secondary">Back to playlist</a>
+}
+else if (Model.Item is not null)
+{
+    var song = Model.Item;
+
+    <dl class="row">
+        <dt class="col-sm-3">ID</dt>
+        <dd class="col-sm-9">@song.Id</dd>
+        <dt class="col-sm-3">Title</dt>
+        <dd class="col-sm-9">@song.Title</dd>
+        <dt class="col-sm-3">Artist</dt>
+        <dd class="col-sm-9">@song.Artist</dd>
+        <dt class="col-sm-3">Album</dt>
+        <dd class="col-sm-9">@song.Album</dd>
+        <dt class="col-sm-3">Genre</dt>
+        <dd class="col-sm-9">@song.Genre</dd>
+        <dt class="col-sm-3">Release Year</dt>
+        <dd class="col-sm-9">@song.ReleaseYear</dd>
+    </dl>
+    @* add edit, delete and back to playlist button *@
+    <div class="mt-3">
+        <a asp-page="./Edit" asp-route-id="@song.Id" class="btn btn-primary">Edit</a>
+        <a asp-page="./Delete" asp-route-id="@song.Id" class="btn btn-danger ms-2">Delete</a>
+        <a asp-page="./Index" class="btn btn-secondary ms-2">Back to playlist</a>
+    </div>
+}
+

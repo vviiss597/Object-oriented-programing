@@ -7,6 +7,8 @@ namespace Backend.Api.Services;
 public class SongService : ISongService
 {
     private readonly AppDbContext _context;
+    
+    //Constructor: for initialize
     public SongService(AppDbContext context)
     {
         _context = context;
@@ -36,7 +38,7 @@ public class SongService : ISongService
         }
 
         _context.Songs.Remove(song);
-        await _context.SaveAsync();
+        await _context.SaveChangesAsync();
         return true;
     }
 
@@ -53,9 +55,9 @@ public class SongService : ISongService
         existingSong.Artist = song.Artist;
         existingSong.Album = song.Album;
         existingSong.Genre = song.Genre;
-        existingSong.DurationSeconds = song.DurationSeconds;
+        existingSong.ReleaseYear = song.ReleaseYear;
 
-        await _context.SavechangesAsync();
+        await _context.SaveChangesAsync();
         return existingSong;
     }
 

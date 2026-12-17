@@ -21,7 +21,7 @@ if (string.IsNullOrWhiteSpace(connectionString))
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(connectionString));
 
-// 4. 註冊你的音樂服務層（依賴注入：只要有人要 ISongService，就給他 SongService）
+// 4. if asking ISongService return SongService
 builder.Services.AddScoped<ISongService, SongService>();
 
 var app = builder.Build();
