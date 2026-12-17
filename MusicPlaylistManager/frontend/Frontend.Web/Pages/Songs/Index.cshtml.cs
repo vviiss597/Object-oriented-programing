@@ -22,10 +22,12 @@ public class IndexModel : PageModel
     {
         try
         {
+            //eliminate the "space" in the end
+            //?. --> prevent error when its null and cannot eliminate anything
             Query = Query?.Trim();
-            Items = string.IsNullOrWhiteSpace(Query)
-                ? await _songs.GetAllAsync()
-                : await _songs.SearchAsync(Query);
+            Items = string.IsNullOrWhiteSpace(Query) //check is null or typed
+                ? await _songs.GetAllAsync() //if null
+                : await _songs.SearchAsync(Query); //if is typed
         }
         catch (Exception exception) when (exception is HttpRequestException or TaskCanceledException)
         {
