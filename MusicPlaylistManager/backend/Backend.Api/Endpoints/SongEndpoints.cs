@@ -3,6 +3,9 @@ using Backend.Api.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
 
+//Api
+//define URL Routing and receive call from frontend 
+// and call Service to manage and return JASON
 namespace Backend.Api.Endpoints;
 
 public static class SongEndpoints

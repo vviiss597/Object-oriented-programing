@@ -4,7 +4,7 @@ using Frontend.Web.Models;
 
 namespace Frontend.Web.Services;
 
-//
+//sent Http request(get, post, put, delete) to backend api
 public class SongApiClient
 {
     //Encapsulation

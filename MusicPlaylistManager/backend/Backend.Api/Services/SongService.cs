@@ -2,6 +2,7 @@ using Backend.Api.Data;
 using Backend.Api.Models;
 using Microsoft.EntityFrameworkCore; //include (Add, Remove, FindAsync, Where, ToListAsnc, SaveChangesAsync)
 
+//show how all function work like (method)
 namespace Backend.Api.Services;
 
 public class SongService : ISongService

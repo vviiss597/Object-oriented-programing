@@ -3,6 +3,8 @@ using System.Runtime.CompilerServices;
 
 namespace Frontend.Web.Models;
 
+//to catch backend's JSON(data in array)
+//and add Verification rule 
 public class Song
 {
     //Required and Range --> are fata annotations: limit the type of the input

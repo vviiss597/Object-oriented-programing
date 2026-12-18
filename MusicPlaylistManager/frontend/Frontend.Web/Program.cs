@@ -1,6 +1,8 @@
 using Frontend.Web.Services;
 var builder = WebApplication.CreateBuilder(args);
 
+//connect backend api & Html Pages
+
 // Add services to the container.
 builder.Services.AddRazorPages();
 var backendUrl = builder.Configuration["BackendApi:BaseUrl"];

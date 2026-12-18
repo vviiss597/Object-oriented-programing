@@ -7,14 +7,14 @@ namespace Frontend.Web.Pages.Songs;
 
 public class CreateModel : PageModel
 {
-    private readonly SongApiClient _songs;
+    private readonly SongApiClient _songs; //field--> private 
 
-    public CreateModel(SongApiClient songs)
+    public CreateModel(SongApiClient songs) //constructor
     {
         _songs = songs;
     }
 
-    [BindProperty]
+    [BindProperty] //automatically matches input field
     public Song Input { get; set; } = new();
 
     public void OnGet()

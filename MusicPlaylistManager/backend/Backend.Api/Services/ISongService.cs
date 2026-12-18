@@ -8,6 +8,8 @@ namespace Backend.Api.Services;
 
 //a class can implement mutiple interfaces
 //no variables only contain constants
+
+//define all function names
 public interface ISongService
 {
     // <IEnumerable> --> list

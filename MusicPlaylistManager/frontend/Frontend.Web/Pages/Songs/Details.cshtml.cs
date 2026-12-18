@@ -14,14 +14,15 @@ public class DetailsModel : PageModel
         _songs = songs;
     }
 
-    public Song? Item { get; private set; }
+    public Song? Item { get; private set; } //property--> with get; set;
     public string? ErrorMessage { get; private set; }
 
     public async Task<IActionResult> OnGetAsync(int id)
     {
-        try
+        try //if exist an error--> throw to catch without moving on to next line
         {
             Item = await _songs.GetByIdAsync(id);
+            //if null--> notfound() ; if not -->page()
             return Item is null ? NotFound() : Page();
         }
         catch (Exception exception) when (exception is HttpRequestException or TaskCanceledException)

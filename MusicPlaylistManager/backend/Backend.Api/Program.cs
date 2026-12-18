@@ -3,6 +3,7 @@ using Backend.Api.Endpoints;
 using Backend.Api.Services;
 using Microsoft.EntityFrameworkCore;
 
+//connect AddDbContext(SQL) & ISongService & Endpoint
 var builder = WebApplication.CreateBuilder(args);
 
 // 1. Register Swagger 
